@@ -1,0 +1,398 @@
+/* Общий фон сайта */
+body {
+  background-color: #000000; /* черный фон для всего сайта */
+  color: #106186; /* белый текст, чтобы на черном было видно */
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Верхняя область (хедер) */
+header {
+  background: linear-gradient(90deg, #000000, #000000); /* градиент от оранжевого к темно-оранжевому */
+  color: #c4c4c4;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+
+/* Ссылки в хедере */
+header a {
+  color: #eeeeee;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+header a:hover {
+  color: #ffffff; /* при наведении светло-оранжевый */
+}
+
+/* Секция меню */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Карточки блюд */
+.menu-item {
+  background-color: #333129; /* чуть светлее черного для контраста */
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(58, 54, 48, 0.3); /* тёплая тень */
+  overflow: hidden;
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.menu-item:hover {
+  transform: translateY(-5px);
+} 
+.menu-item img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-bottom: 2px solid #292421; /* акцент на изображении */
+}
+
+/* Кнопки */
+button {
+  background-color: #fdae04;
+  color: #ffffff;
+  border: none;
+  padding: 10px 20px;
+  margin: 10px 0;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #3d00e6;
+}
+/* Кнопки главного меню (ссылки в хедере) */
+header a {
+  background-color: #fda708; /* темно-зеленый фон */
+  color: #fff;               /* белый текст */
+  padding: 10px 15px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+/* Hover эффект */
+header a:hover {
+  background-color: #27ae60; /* чуть темнее при наведении */
+  color: #fff;
+}
+body {
+  background-color: #000000; /* светло-серый фон */
+  color: #333;               /* текст делаем темным, чтобы было видно */
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+}body {
+  background-color: #000;
+  color: #f0f0f0;
+  font-family: "Segoe UI", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 80%;
+  margin: auto;
+  padding: 30px;
+}
+
+h1, h2, h3 {
+  color: #ffcc00;
+}
+
+.cart-list {
+  margin-top: 20px;
+}
+
+.cart-item {
+  background-color: #d6b600;
+  border: 2px solid #333;
+  padding: 10px 20px;
+  margin: 10px 0;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.quantity-controls button {
+  background-color: #ffcc00;
+  border: none;
+  color: black;
+  padding: 5px 10px;
+  margin: 0 5px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.quantity-controls button:hover {
+  background-color: #ffaa00;
+}
+
+.quantity-controls .remove {
+  background-color: #d80b0b;
+  color: white;
+}
+
+.quantity-controls .remove:hover {
+  background-color: #cc0000;
+}
+
+.pay-button {
+  background-color: #ffcc00;
+  color: black;
+  padding: 10px 15px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.pay-button:hover {
+  background-color: #ffaa00;
+}
+
+.clear-button, .back-button {
+  background-color: #ffcc00;
+  color: rgb(0, 0, 0);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 15px;
+  display: inline-block;
+  transition: 0.3s;
+}
+
+.clear-button:hover, .back-button:hover {
+  background-color: #ffaa00;
+}
+
+.bank-card {
+  background-color: #d1a103;
+  border: 1px solid #801616;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+  list-style: none; /* убираем точки */
+  padding: 0;
+  margin: 0;
+  width: 200px; /* ширина меню, можно менять */
+}
+
+.menu-shashlik {
+  list-style: none; /* убираем точки */
+  padding: 0;
+  margin: 0;
+  width: 200px; /* ширина меню, можно менять */
+}
+
+.product-card {
+  width: 260px;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 16px;
+  background: #d19107;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+  text-align: center;
+}
+
+.product-card h3 {
+  color: #ffcc00;
+  margin-bottom: 15px;
+}
+
+/* твой стиль кнопок */
+.menu-item {
+  display: block;
+  background: linear-gradient(145deg, #1e1e1e, #2b2b2b);
+  color: #ffcc00;
+  padding: 15px;
+  border-radius: 16px;
+  font-size: 18px;
+  font-weight: bold;
+  text-decoration: none;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+  margin-bottom: 10px;
+}
+
+.menu-item:hover {
+  background: linear-gradient(145deg, #ff4500, #b22222);
+  color: #fff;
+  transform: translateY(-5px);
+  box-shadow: 0 0 20px rgba(255, 100, 0, 0.6);
+}
+.menu-item {
+  background: linear-gradient(145deg, #1e1e1e, #2b2b2b);
+  color: #ffcc00;
+  padding: 20px;
+  text-align: center;
+  border-radius: 16px;
+  font-size: 20px;
+  font-weight: bold;
+  text-decoration: none;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+  width: 260px;
+  margin: 20px;
+  display: inline-block;
+}
+
+.menu-item:hover {
+  background: linear-gradient(145deg, #ff4500, #b22222);
+  color: #fff;
+  transform: translateY(-5px);
+  box-shadow: 0 0 20px rgba(255, 100, 0, 0.6);
+}
+
+.menu-item img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+.menu-item h3 {
+  margin: 10px 0;
+}
+
+.menu-item ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+.menu-item button {
+  background-color: #ffcc00;
+  color: #000;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.menu-item button:hover {
+  background-color: #fff;
+  color: #b22222;
+}
+/* === Кнопки категорий на главном меню === */
+.menu-buttons {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  padding: 30px;
+  justify-items: center;
+}
+
+.menu-button {
+  background-color: #aa0c0c; /* Черный фон */
+  color: white;
+  font-size: 20px;
+  padding: 20px 30px;
+  border: none;
+  border-radius: 15px;
+  text-decoration: none;
+  text-align: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+  width: 100%;
+  max-width: 220px;
+}
+
+.menu-button:hover {
+  background-color: #e63946; /* Красный при наведении */
+  transform: scale(1.08);
+  box-shadow: 0 6px 15px rgba(230, 57, 70, 0.6);
+  color: #fff;
+}
+
+.menu-button:active {
+  transform: scale(0.97);
+  box-shadow: 0 2px 8px rgba(255, 255, 255, 0.2);
+}
+footer {
+  background-color: #222;
+  color: #fff;
+  text-align: center;
+  padding: 20px 10px;
+  font-size: 16px;
+  margin-top: 40px;
+}
+
+footer a {
+  color: #ffbb33;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+.footer-container p {
+  margin: 5px 0;
+}
+footer {
+  background-color: #222;
+  color: #fff;
+  text-align: center;
+  padding: 20px 10px;
+  font-size: 16px;
+  margin-top: 40px;
+}
+
+footer a {
+  color: #ffbb33;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+.footer-container p {
+  margin: 5px 0;
+}
+
+.map-link {
+  margin-left: 10px;
+  padding: 5px 10px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.map-link.yandex {
+  background-color: #fc3f1d;
+  color: white;
+}
+
+.map-link.yandex:hover {
+  background-color: #ff6650;
+}
+
+.map-link.gis {
+  background-color: #00a862;
+  color: white;
+}
+
+.map-link.gis:hover {
+  background-color: #33c285;
+}

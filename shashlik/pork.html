@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Свиные шашлыки</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Свиные шашлыки</h1>
+    <a href="index.html">← Назад</a>
+    <a href="cart.html">Корзина 🛒</a>
+  </header>
+
+  <main>
+    <section class="menu-grid">
+
+      <!-- Свинная шейка -->
+      <div class="menu-item">
+        <img src="images/pork-neck.jpg" alt="Свиная шейка">
+        <h3>Свиная шейка</h3>
+        <ul>
+          <li><button onclick="addToCart('Свиная шейка 350г', 500)">350г - 500 ₽</button></li>
+        </ul>
+      </div>
+
+      <!-- Свинная ребро -->
+      <div class="menu-item">
+        <img src="images/pork-loin.jpg" alt="Свиная ребро">
+        <h3>Свиная ребро</h3>
+        <ul>
+          <li><button onclick="addToCart('Свиная ребро 350г', 450)">350г - 450 ₽</button></li>
+        </ul>
+      </div>
+
+      <!-- Свинная спинка (чалагач) -->
+      <div class="menu-item">
+        <img src="images/pork-breast.jpg" alt="Свиная спинка (чалагач)">
+        <h3>Свиная спинка (чалагач)</h3>
+        <ul>
+          <li><button onclick="addToCart('Свиная спинка (чалагач) 450г', 600)">450г - 600 ₽</button></li>
+        </ul>
+      </div>
+
+    </section>
+  </main>
+</body>
+</html>

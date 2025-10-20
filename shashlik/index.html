@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <body>
+  <div class="container">
+    <h1 class="title">Добро пожаловать в<br>Шашлычную у Шаха</h1>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Меню шашлычной</title>
+<style>
+  body {
+    background-color: #000; /* черный фон */
+    color: #fff;
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+  }
+
+  .menu {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    width: 90%;
+    max-width: 800px;
+  }
+
+  .menu-item {
+    background: linear-gradient(145deg, #1e1e1e, #2b2b2b);
+    color: #ffcc00;
+    padding: 20px;
+    text-align: center;
+    border-radius: 16px;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+    transition: all 0.3s ease;
+  }
+
+  .menu-item:hover {
+    background: linear-gradient(145deg, #ff4500, #b22222);
+    color: #fff;
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px rgba(255, 100, 0, 0.6);
+  }
+
+  .emoji {
+    font-size: 28px;
+    display: block;
+    margin-top: 8px;
+  }
+</style>
+</head>
+<body>
+
+<div class="menu">
+  <a href="pork.html" class="menu-item">Свиные шашлыки <span class="emoji">🐷</span></a>
+  <a href="lamb.html" class="menu-item">Бараньи шашлыки <span class="emoji">🐑</span></a>
+  <a href="chicken.html" class="menu-item">Куриные шашлыки <span class="emoji">🐔</span></a>
+  <a href="grill.html" class="menu-item">Люля-Кебаб <span class="emoji"> 🍢</span></a>
+  <a href="drinks.html" class="menu-item">Напитки и Гарнир <span class="emoji">🍸🍄</span></a>
+  <a href="cart.html" class="menu-item">Корзина <span class="emoji">🛒</span></a>
+</div>
+
+<footer>
+  <div class="footer-container">
+    <p>
+      📍 Адрес: г. Оренбург, ул. Гаранькина 16/2
+      <a href="https://yandex.ru/maps/-/CLVuyALz" target="_blank" class="map-link yandex">Яндекс.Карты</a>
+      <a href="https://go.2gis.com/pC6BO" target="_blank" class="map-link gis">2ГИС</a>
+    </p>
+    <p>📞 Телефон: <a href="tel:+79296234567">8 (929) 613-45-67</a></p>
+    <p>© 2025 Шашлычная "У Шаха" — Все права защищены</p>
+  </div>
+</footer>
+
+</body>
+
+</html>
+

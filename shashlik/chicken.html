@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Куриные шашлыки</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Куриные шашлыки</h1>
+    <a href="index.html">← Назад</a>
+    <a href="cart.html">Корзина 🛒</a>
+  </header>
+
+  <main>
+    <section class="menu-grid">
+
+      <!-- Куриные ножки -->
+      <div class="menu-item">
+        <img src="images/chicken-tigh.jpg" alt="Куриные ножки">
+        <h3>Куриные ножки</h3>
+        <ul>
+          <li><button onclick="addToCart('Куриные ножки 1000г', 800)">200г - 800 ₽</button></li>
+        </ul>
+      </div>
+
+      <!-- Куриные крылышки -->
+      <div class="menu-item">
+        <img src="images/1.jpg" alt="Куриные крылышки">
+        <h3>Куриные крылышки</h3>
+        <ul>
+          <li><button onclick="addToCart('Куриные крылышки 600г', 400)">600г - 400 ₽</button></li>
+          <li><button onclick="addToCart('Куриные крылышки 1200г', 800)">1200г - 800 ₽</button></li>
+        </ul>
+      </div>
+      <div class="menu-item">
+  <img src="images/12345.jpg" alt="Курица в лаванге">
+  <h3>Курица в тандыре (лаванги)</h3>
+  <p class="product-desc">Курица, фаршированная лаванги, запечённая в тандыре — ароматный национальный деликатес.</p>
+  <ul>
+    <li><button onclick="addToCart('Курица в лаванги 2200г', 1500)">2200г - 1500 ₽</button></li>
+    <li><button onclick="addToCart('Курица в лаванги 1500г', 1000)">1500г - 1000 ₽</button></li>
+  </ul>
+</div>
+
+
+    </section>
+  </main>
+</body>
+</html>

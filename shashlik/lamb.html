@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Бараньи шашлыки</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Бараньи шашлыки</h1>
+    <a href="index.html">← Назад</a>
+    <a href="cart.html">Корзина 🛒</a>
+  </header>
+
+  <main>
+    <section class="menu-grid">
+
+      <!-- Шея баранины -->
+      <div class="menu-item">
+        <img src="images/lamb-neck.jpg" alt="Баранья шея">
+        <h3>Баранья шея</h3>
+        <ul>
+          <li><button onclick="addToCart('Баранья шея 350г', 800)">350г - 800 ₽</button></li>
+        </ul>
+      </div>
+
+      <!-- Корейка баранины -->
+      <div class="menu-item">
+        <img src="images/lamb-loin.jpg" alt="Баранья корейка">
+        <h3>Баранья корейка</h3>
+        <ul>
+          <li><button onclick="addToCart('Баранья корейка 350г', 900)">350г - 900 ₽</button></li>
+        </ul>
+      </div>
+
+      <!-- Филе баранины -->
+      <div class="menu-item">
+        <img src="images/lamb-fillet.jpg" alt="Баранье филе">
+        <h3>Баранье филе</h3>
+        <ul>
+          <li><button onclick="addToCart('Баранье филе 350г', 800)">350г - 800 ₽</button></li>
+        </ul>
+      </div>
+
+    </section>
+  </main>
+</body>
+</html>

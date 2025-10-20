@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Напитки и Гарнир</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Напитки и Гарнир</h1>
+    <a href="index.html">← Назад</a>
+    <a href="cart.html">Корзина 🛒</a>
+  </header>
+
+  <main>
+    <section class="menu-grid">
+
+      <!-- НАТАХТАРИ -->
+      <div class="menu-item">
+        <img src="images/natahtari.jpg" alt="НАТАХТАРИ">
+        <h3>НАТАХТАРИ</h3>
+        <ul>
+          <li><button onclick="addToCart('НАТАХТАРИ домашний 0.5л', 150)">0.5л - 150 ₽</button></li>
+          <li><button onclick="addToCart('НАТАХТАРИ домашний 1л', 220)">1л - 220 ₽</button></li>
+        </ul>
+      </div>
+
+      <!-- Минеральная вода -->
+      <div class="menu-item">
+        <img src="images/mineral-water.jpg" alt="Минеральная вода">
+        <h3>Минеральная вода</h3>
+        <ul>
+          <li><button onclick="addToCart('Минеральная вода 0.5л', 50)">0.5л - 50 ₽</button></li>
+          <li><button onclick="addToCart('Минеральная вода 1л', 90)">1л - 90 ₽</button></li>
+        </ul>
+      </div>
+
+      <!-- Кока-Кола -->
+      <div class="menu-item">
+        <img src="images/coca-cola.jpg" alt="Кока-Кола">
+        <h3>Кока-Кола</h3>
+        <ul>
+          <li><button onclick="addToCart('Кока-Кола 1л', 120)">1л - 120 ₽</button></li>
+        </ul>
+      </div>
+      <!-- Шампиньоны -->
+      <div class="menu-item">
+        <img src="images/mushrooms.jpg" alt="Шампиньоны">
+        <h3>Шампиньоны</h3>
+        <ul>
+          <li><button onclick="addToCart('Шампиньоны', 300)">300 ₽</button></li>
+        </ul>
+      </div>
+
+      <!-- Перец, Баклажан и Помидоры -->
+      <div class="menu-item">
+        <img src="images/zucchini.jpg" alt="Перец, Баклажан и Помидоры">
+        <h3>Перец, Баклажан и Помидоры</h3>
+        <ul>
+          <li><button onclick="addToCart('Перец, Баклажан и Помидоры', 400)">400 ₽</button></li>
+        </ul>
+      </div>
+
+      <!-- Пахлава -->
+      <div class="menu-item">
+        <img src="images/пахлава.jpg" alt="Пахлава">
+        <h3>Пахлава Домашняя</h3>
+        <ul>
+          <li><button onclick="addToCart('Пахлава 1 шт', 70)">1 шт - 70 ₽</button></li>
+        </ul>
+      </div>
+
+    </section>
+  </main>
+</body>
+</html>
